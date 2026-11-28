@@ -1,0 +1,50 @@
+[
+ {
+  "title": "JavaScript Level 1 - TOFAS",
+  "issuer": "SPRIX / Hiroshima University",
+  "year": "2026",
+  "img": "images/cert-1.jpg"
+ },
+ {
+  "title": "JavaScript Level 2 - TOFAS",
+  "issuer": "SPRIX / Hiroshima University",
+  "year": "2026",
+  "img": "images/cert-2.jpg"
+ },
+ {
+  "title": "JavaScript Level 3 - TOFAS",
+  "issuer": "SPRIX / Hiroshima University",
+  "year": "2026",
+  "img": "images/cert-3.jpg"
+ },
+ {
+  "title": "English for IT 1",
+  "issuer": "Cisco /USA",
+  "year": "2026",
+  "img": "images/cert-4.jpg"
+ },
+ {
+  "title": "Digital Transformation, Software Innovation, and Business Excellence",
+  "issuer": "ELARABY",
+  "year": "2026",
+  "img": "images/cert-5.jpg"
+ },
+ {
+  "title": "Introduction to Data Science",
+  "issuer": "Cisco / USA",
+  "year": "2026",
+  "img": "images/cert-6.jpg"
+ },
+ {
+  "title": "Getting Started with Cisco Packet Tracer",
+  "issuer": "Cisco / USA",
+  "year": "2026",
+  "img": "images/cert-7.jpg"
+ },
+ {
+  "title": "English for IT 2",
+  "issuer": "Cisco / USA",
+  "year": "2026",
+  "img": "images/cert-8.jpg"
+ }
+]
