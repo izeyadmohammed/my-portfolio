@@ -18,22 +18,10 @@
   "img": "images/cert-3.jpg"
  },
  {
-  "title": "English for IT 1",
-  "issuer": "Cisco /USA",
-  "year": "2026",
-  "img": "images/cert-4.jpg"
- },
- {
   "title": "Digital Transformation, Software Innovation, and Business Excellence",
   "issuer": "ELARABY",
   "year": "2026",
   "img": "images/cert-5.jpg"
- },
- {
-  "title": "Introduction to Data Science",
-  "issuer": "Cisco / USA",
-  "year": "2026",
-  "img": "images/cert-6.jpg"
  },
  {
   "title": "Getting Started with Cisco Packet Tracer",
@@ -42,9 +30,111 @@
   "img": "images/cert-7.jpg"
  },
  {
-  "title": "English for IT 2",
-  "issuer": "Cisco / USA",
+  "title": "Network Defense",
+  "issuer": "Cisco Networking Academy",
   "year": "2026",
-  "img": "images/cert-8.jpg"
+  "img": "images/nc-network-defense.jpg"
+ },
+ {
+  "title": "Cyber Threat Management",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-cyber-threat-management.jpg"
+ },
+ {
+  "title": "Data Science Essentials with Python",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-data-science-essentials-with-python.jpg"
+ },
+ {
+  "title": "Network Support and Security",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-network-support-and-security.jpg"
+ },
+ {
+  "title": "Security and Connectivity Support",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-security-and-connectivity-support.jpg"
+ },
+ {
+  "title": "Network Addressing and Basic Troubleshooting",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-network-addressing-and-basic-troubleshooting.jpg"
+ },
+ {
+  "title": "Networking Devices and Initial Configuration",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-networking-devices-and-initial-configuration.jpg"
+ },
+ {
+  "title": "Introduction to Cybersecurity",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-introduction-to-cybersecurity.jpg"
+ },
+ {
+  "title": "Operating Systems Support",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-operating-systems-support.jpg"
+ },
+ {
+  "title": "Endpoint Security",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-endpoint-security.jpg"
+ },
+ {
+  "title": "Networking Basics",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-networking-basics.jpg"
+ },
+ {
+  "title": "Build Your Resume with AI",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-build-your-resume-with-ai.jpg"
+ },
+ {
+  "title": "Prompt Like an Engineer",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-prompt-like-an-engineer.jpg"
+ },
+ {
+  "title": "IT Customer Support Basics",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-it-customer-support-basics.jpg"
+ },
+ {
+  "title": "Introduction to Modern AI",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-introduction-to-modern-ai.jpg"
+ },
+ {
+  "title": "English for IT 2",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-english-for-it-2.jpg"
+ },
+ {
+  "title": "Introduction to Data Science",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-introduction-to-data-science.jpg"
+ },
+ {
+  "title": "English for IT 1",
+  "issuer": "Cisco Networking Academy",
+  "year": "2026",
+  "img": "images/nc-english-for-it-1.jpg"
  }
 ]
